@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.starwaytrade/starwaytrade-v46-mcp",
+  "description": "5-minute SEC EDGAR, Federal Register & semiconductor catalyst wire, strictly causal V46 cross-asset signals (22 US tickers incl. SNDK, MU, NVDA, TSM), OHLCV K-line event joins, FTS5 RAG synthesis, and portfolio P&L attribution.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/DreamYuki/starwaytrade-mcp-server",
+    "source": "github"
+  },
+  "version": "2.5.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://starwaytrade.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your StarwayTrade Pro Alpha API key (st_live_...)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

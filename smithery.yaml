@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - starwaytradeApiKey
+    properties:
+      starwaytradeApiKey:
+        type: string
+        description: StarwayTrade Pro Alpha API key (st_live_...) from https://starwaytrade.com/developers/
+  commandFunction: |-
+    (config) => ({
+      command: 'python3',
+      args: ['starwaytrade_mcp.py'],
+      env: { STARWAYTRADE_API_KEY: config.starwaytradeApiKey }
+    })
